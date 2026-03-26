@@ -1,0 +1,23 @@
+body {
+   font-family: Arial;
+   background-color: #f0f0f0;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+}
+.container {
+   background-color: white;
+   padding: 30px;
+   width: 300px;
+}
+h1 {
+   text-align: center;
+}
+label {
+   display: block;
+   margin-top: 15px;
+}
+input {
+   width: 100%;
+   padding: 8px;
